@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Écoute ! – Unité 5</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f8fb;--card:#fff;--ink:#1d2b36;--mut:#566775;--line:#d9e3ea;--teal:#127f81;--or:#c75a14;--pk:#c91c52;--gr:#5f8a0a;--bl:#0a78b3;--rule:#cfe0ee;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a20;--card:#1b2830;--ink:#eaf1f6;--mut:#9fb1bf;--line:#2c3b46;--teal:#4cc9cb;--or:#f39c5c;--pk:#ff6b94;--gr:#a9d636;--bl:#4db9f2;--rule:#1d2d38;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111a20;--card:#1b2830;--ink:#eaf1f6;--mut:#9fb1bf;--line:#2c3b46;--teal:#4cc9cb;--or:#f39c5c;--pk:#ff6b94;--gr:#a9d636;--bl:#4db9f2;--rule:#1d2d38;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;font:400 17px/1.55 Nunito,system-ui,sans-serif;color:var(--ink);background-color:var(--bg);
+background-image:repeating-linear-gradient(var(--bg) 0 31px,var(--rule) 31px 32px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:2px solid var(--line)}
+nav{display:flex;gap:4px;overflow-x:auto;padding:8px 12px;max-width:960px;margin:auto}
+nav a{flex:none;padding:8px 14px;border-radius:99px;color:var(--ink);text-decoration:none;font-weight:800;font-size:15px}
+nav a.on{background:var(--a,var(--bl));color:#fff}
+nav a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--bl);outline-offset:2px}
+main{max-width:960px;margin:auto;padding:20px 14px 60px}
+section{display:none}section.on{display:block}
+.hero{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:26px 22px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,8vw,56px);color:var(--bl)}
+.hero p{max-width:60ch;color:var(--mut);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.tile{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-left:8px solid var(--a);border-radius:14px;padding:14px 16px}
+.tile h3{color:var(--a);font-size:22px;margin:0 0 4px}.tile span{color:var(--mut);font-size:15px}
+.tile:hover{border-color:var(--a)}
+h2.t{font-size:34px;color:var(--a)}
+.card{background:var(--card);border:2px solid var(--line);border-top:6px solid var(--a);border-radius:14px;padding:16px 18px;margin:0 0 14px}
+.card h3{color:var(--a);font-size:23px}
+.say{list-style:none;margin:0;padding:0}
+.say li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+.say li:last-child{border:0}.say b{font-weight:800}.say i{color:var(--mut);font-style:normal;text-align:right}
+.say li::after{content:"🔊";font-size:14px;opacity:.5;order:3}
+.say li:hover b{color:var(--a)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer}
+.chip,.n,.fc{background:var(--bg);border:2px solid var(--line);color:var(--ink);border-radius:10px}
+.chip{padding:6px 12px;font-weight:600}.chip:hover,.n:hover{border-color:var(--a)}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.n{padding:6px 4px;display:flex;flex-direction:column;align-items:center}.n b{font:600 24px Fredoka,sans-serif;color:var(--a)}.n small{font-size:13px;color:var(--mut)}
+.fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.fc{min-height:120px;padding:10px;text-align:center;font-weight:800;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px}
+.fc .e{font-size:38px}.fc.f{background:var(--a);border-color:var(--a);color:#fff}.fc.f small{font-weight:600}
+table{border-collapse:collapse;width:100%}th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--a)}
+.rule{background:var(--bg);border-left:5px solid var(--a);padding:8px 12px;border-radius:0 10px 10px 0;margin:8px 0}
+mark{background:none;color:var(--pk);font-weight:800}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button{padding:8px 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:800}
+.tabs button.on{background:var(--a);border-color:var(--a);color:#fff}
+.q{font:600 26px Fredoka,sans-serif;margin:10px 0}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--a)}
+.opt.ok{background:#2f8f3a;border-color:#2f8f3a;color:#fff}.opt.ko{background:#c0392b;border-color:#c0392b;color:#fff}
+input[type=text]{font:inherit;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);width:min(260px,100%)}
+.go{padding:10px 18px;border-radius:12px;border:0;background:var(--a);color:#fff;font-weight:800}
+.fb{min-height:1.6em;font-weight:800;margin:8px 0}.sc{color:var(--mut);font-size:15px}
+#toast{display:none;position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);max-width:520px;margin:auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:15px;z-index:20}
+
+.hero h1{color:var(--a)}.bd{float:right;color:var(--gr);font-weight:800}
+.player{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tg{padding:9px 14px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:800}.tg.on{background:var(--a);border-color:var(--a);color:#fff}
+.qb,.ob{margin:0 0 20px}.q2{font-weight:800;margin-bottom:6px}.tr p{margin:5px 0}ol{padding-left:22px}
+#toast{display:none;position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);max-width:520px;margin:auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:15px;z-index:20}
+body{--a:var(--or)}</style></head>
+<body>
+<header><nav id="nav"></nav></header>
+<main id="main">
+<section id="accueil"><div class="hero"><h1>Écoute !</h1><p>Unité 5 – À la maison – compréhension orale. Ascolta i dialoghi in francese, poi rispondi alle domande chiuse e aperte. Puoi riascoltare quante volte vuoi e, alla fine, leggere la trascrizione.</p><p><button class="go" data-test>🔊 Test audio</button> <span class="sc"></span></p></div>
+<div class="grid" id="tiles"></div>
+<div class="card" style="margin-top:14px"><h3>Come si fa</h3><ol><li>Tocca <b>▶ Écouter</b> e ascolta il dialogo.</li><li>Domande chiuse: scegli la risposta giusta.</li><li>Domande aperte: scrivi una frase in francese e tocca <b>Vérifier</b>.</li><li>Riascolta (anche in modalità lenta 🐢) e controlla con la trascrizione.</li></ol><p class="sc">L’audio usa la voce francese del dispositivo: se non senti nulla, installa una voce francese nelle impostazioni di sistema.</p></div></section>
+<div id="secs"></div></main>
+<script>
+const $=s=>document.querySelector(s),norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’‘]/g,"'").replace(/[-\s]+/g," ").trim();
+const DATA=[{"id": "a1", "t": "Ma maison", "top": "Décrire la maison", "ctx": "Paul fa delle domande a Léa sulla sua casa.", "sp": [["Paul", 0.8], ["Léa", 1.3]], "l": [[0, "Léa, tu habites dans une maison ?"], [1, "Oui, j’habite dans une grande maison avec un jardin."], [0, "Il y a combien de chambres ?"], [1, "Il y a trois chambres, une cuisine, un salon et deux salles de bains."], [0, "Il y a un garage ?"], [1, "Non, il n’y a pas de garage, mais il y a un arbre dans le jardin."]], "q": [["Léa habite dans…", ["un appartement", "une maison", "un immeuble"], 1], ["Il y a combien de chambres ?", ["deux", "trois", "quatre"], 1], ["Vrai ou faux ? Il y a un garage.", ["Vrai", "Faux"], 1], ["Dans le jardin, il y a…", ["une table", "une voiture", "un arbre"], 2]], "o": [["Combien de salles de bains y a-t-il ?", "Il y a deux salles de bains.", "deux|2"], ["Il y a un garage chez Léa ? Réponds par une phrase.", "Non, il n’y a pas de garage.", "non,garage"]]}, {"id": "a2", "t": "Mon appartement", "top": "Décrire un appartement", "ctx": "Tom chiede a Marie come è fatto il suo appartamento.", "sp": [["Tom", 0.8], ["Marie", 1.3]], "l": [[0, "Tu habites dans un immeuble ?"], [1, "Oui, au troisième étage. Il y a un ascenseur."], [0, "Il y a combien de pièces dans ton appartement ?"], [1, "Il y a quatre pièces : une chambre, un salon, une cuisine et une salle de bains."], [0, "La cuisine est à côté du salon ?"], [1, "Oui, elle est à droite du salon. Et ma chambre est en face de l’entrée."]], "q": [["À quel étage habite Marie ?", ["au premier étage", "au deuxième étage", "au troisième étage"], 2], ["Il y a un ascenseur ?", ["Oui", "Non"], 0], ["Combien de pièces y a-t-il ?", ["trois", "quatre", "cinq"], 1], ["La cuisine est…", ["à gauche du salon", "à droite du salon", "derrière le salon"], 1]], "o": [["Où est la chambre de Marie ?", "Elle est en face de l’entrée.", "face"], ["Quelles pièces y a-t-il ?", "Il y a une chambre, un salon, une cuisine et une salle de bains.", "chambre,salon,cuisine,salle de bain"]]}, {"id": "a3", "t": "Dans ma chambre", "top": "Les meubles et les positions", "ctx": "Léa chiede a Hugo com’è la sua camera.", "sp": [["Léa", 1.3], ["Hugo", 0.8]], "l": [[0, "Hugo, comment est ta chambre ?"], [1, "Elle est petite. Il y a un lit à gauche et un bureau devant la fenêtre."], [0, "Il y a une télé ?"], [1, "Non, il n’y a pas de télé. Il y a une étagère à côté du bureau, avec des livres."], [0, "Et la lampe ?"], [1, "La lampe est sur le bureau. Et mon sac est sous le lit."]], "q": [["La chambre de Hugo est…", ["grande", "petite", "claire"], 1], ["Où est le lit ?", ["à droite", "à gauche", "devant la fenêtre"], 1], ["Il y a une télé ?", ["Oui", "Non"], 1], ["Où est le sac ?", ["sur le lit", "dans l’armoire", "sous le lit"], 2]], "o": [["Où est la lampe ?", "Elle est sur le bureau.", "sur,bureau"], ["Qu’est-ce qu’il y a à côté du bureau ?", "Il y a une étagère.", "etagere"]]}, {"id": "a4", "t": "Où est… ?", "top": "Demander et dire où se trouve un objet", "ctx": "Marie cerca il suo libro e le chiavi e chiede a papà.", "sp": [["Marie", 1.3], ["Papa", 0.8]], "l": [[0, "Papa, où est mon livre de français ?"], [1, "Il est dans le salon, sur la table, à côté de la lampe."], [0, "Et les clés ? Où sont les clés ?"], [1, "Elles sont dans la cuisine, entre le frigo et la fenêtre."], [0, "Je peux prendre ce livre ? C’est pour Léa."], [1, "Oui, tu peux. Prends aussi les clés."], [0, "D’accord, merci papa !"]], "q": [["Où est le livre ?", ["dans la cuisine", "dans le salon", "sous le lit"], 1], ["À côté de quoi est le livre ?", ["la lampe", "le frigo", "la fenêtre"], 0], ["Où sont les clés ?", ["dans la cuisine", "dans le salon", "dans le sac"], 0], ["Pour qui est le livre ?", ["pour Papa", "pour Léa", "pour Marie"], 1]], "o": [["Où sont exactement les clés ?", "Elles sont dans la cuisine, entre le frigo et la fenêtre.", "cuisine,entre"], ["Qu’est-ce que Marie peut prendre ?", "Elle peut prendre le livre.", "livre"]]}],K="fr5l";
+let FV=[],NV=0,tt,tok=0,btn=null,slow=false;
+const loadV=()=>{try{const v=speechSynthesis.getVoices();NV=v.length;FV=v.filter(x=>/^fr/i.test(x.lang)||/fran[cç]|french/i.test(x.name)).sort((a,b)=>(/^fr[-_]?FR/i.test(b.lang)|0)-(/^fr[-_]?FR/i.test(a.lang)|0))}catch(e){}};
+loadV();try{speechSynthesis.onvoiceschanged=loadV}catch(e){}
+const toast=m=>{let t=$("#toast");if(!t){t=document.createElement("div");t.id="toast";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(tt);tt=setTimeout(()=>t.style.display="none",6000)};
+const stop=()=>{tok++;try{speechSynthesis.cancel()}catch(e){}if(btn){btn.textContent="▶ Écouter";btn=null}};
+function play(d,b){if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){toast("Questo browser non supporta la voce. Apri il link in Chrome o Safari.");return}if(btn===b){stop();return}let busy=false;try{busy=speechSynthesis.speaking||speechSynthesis.pending}catch(e){}if(busy||btn)stop();else tok++;loadV();if(NV&&!FV.length){toast("Non trovo una voce francese attiva. Dopo averla installata chiudi e riapri il browser, poi ricarica la pagina.");return}
+ const id=tok;btn=b;b.textContent="⏹ Arrêter";let i=0,started=false;
+ const done=()=>{if(id===tok&&btn===b){btn=null;b.textContent="▶ Écouter"}};
+ const next=()=>{if(id!==tok)return;if(i>=d.l.length){done();return}
+  const l=d.l[i++],sp=d.sp[l[0]],u=new SpeechSynthesisUtterance(l[1]),v=FV.length?FV[l[0]%FV.length]:null;window._u=u;
+  u.lang=v?v.lang:"fr-FR";if(v)u.voice=v;u.pitch=sp[1];u.rate=slow?.65:.9;u.onstart=()=>{started=true};u.onend=()=>setTimeout(next,500);
+  u.onerror=e=>{if(e.error==="interrupted"||e.error==="canceled")return;toast("Lettura non riuscita ("+(e.error||"errore")+"). Ricarica la pagina o aprila direttamente nel browser.");done()};
+  speechSynthesis.speak(u)};
+ try{speechSynthesis.resume()}catch(e){}if(busy)setTimeout(next,150);else next();
+ setTimeout(()=>{if(id===tok&&!started){toast("Il browser non ha avviato l’audio. Controlla il volume e il tasto silenzioso, ricarica la pagina o aprila direttamente nel browser, non nell’anteprima.");done()}},3000)}
+$("#nav").innerHTML=`<a href="#accueil" data-id="accueil">Accueil</a>`+DATA.map((d,i)=>`<a href="#${d.id}" data-id="${d.id}">${i+1}. ${d.t}</a>`).join("");
+$("#tiles").innerHTML=DATA.map((d,i)=>`<a class="tile" href="#${d.id}"><h3>${i+1}. ${d.t}<span class="bd" data-bd="${d.id}"></span></h3><span>${d.top}</span></a>`).join("");
+$("#secs").innerHTML=DATA.map((d,i)=>`<section id="${d.id}"><h2 class="t">${i+1}. ${d.t}</h2><p class="sc">${d.ctx}</p>
+<div class="card player"><button class="go" data-p="${i}">▶ Écouter</button><button class="tg" data-slow>🐢 Lent</button><button class="tg" data-test>🔊 Test audio</button><span class="sc"></span><span class="sc">Ascolta quante volte vuoi, poi rispondi.</span></div>
+<div class="card"><h3>Questions fermées</h3>${d.q.map((q,j)=>`<div class="qb" data-i="${i}" data-j="${j}"><div class="q2">${j+1}. ${q[0]}</div>${q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}<div class="fb"></div></div>`).join("")}<p class="sc" data-sc="${i}"></p></div>
+<div class="card"><h3>Questions ouvertes</h3><p class="sc">Rispondi con una frase in francese.</p>${d.o.map((o,j)=>`<div class="ob" data-i="${i}" data-j="${j}"><div class="q2">${j+1}. ${o[0]}</div><input type="text" autocomplete="off" autocapitalize="off" aria-label="Risposta"> <button class="go">Vérifier</button><div class="fb"></div></div>`).join("")}</div>
+<div class="card"><button class="tg" data-tr>📄 Transcription</button><div class="tr" hidden>${d.l.map(l=>`<p><b>${d.sp[l[0]][0]} :</b> ${l[1]}</p>`).join("")}</div></div></section>`).join("");
+const tst=r=>{loadV();let ok=false;const n=`Voci: ${NV} · francesi: ${FV.length}${FV.length?" ("+FV[0].name+")":""}`;r.textContent=n;try{const u=new SpeechSynthesisUtterance("Bonjour ! Ça va ?");window._u=u;u.lang=FV.length?FV[0].lang:"fr-FR";if(FV.length)u.voice=FV[0];u.onstart=()=>{ok=true;r.textContent=n+" · audio avviato ✔"};u.onerror=e=>{r.textContent=n+" · errore: "+e.error};speechSynthesis.speak(u);setTimeout(()=>{if(!ok)r.textContent=n+" · nessun audio: controlla volume e tasto silenzioso"},3000)}catch(e){r.textContent=n+" · questo browser non supporta la voce: apri il link in Chrome o Safari"}};
+document.addEventListener("click",e=>{const t=e.target.closest("[data-test]");if(t)tst(t.nextElementSibling)});
+const bd=()=>DATA.forEach(d=>{let b=null;try{b=localStorage.getItem(K+d.id)}catch(e){}const el=document.querySelector(`[data-bd="${d.id}"]`);el.textContent=b!==null?`✔ ${b}/${d.q.length}`:""});
+const ans={};
+$("#main").addEventListener("click",e=>{const t=e.target;
+ if(t.dataset.p!==undefined)return play(DATA[+t.dataset.p],t);
+ if(t.dataset.slow!==undefined){slow=!slow;t.classList.toggle("on",slow);return}
+ if(t.dataset.tr!==undefined){const r=t.nextElementSibling;r.hidden=!r.hidden;return}
+ const o=t.closest(".opt");
+ if(o){const q=o.closest(".qb");if(q.dataset.done)return;q.dataset.done=1;const i=+q.dataset.i,j=+q.dataset.j,k=+o.dataset.k,d=DATA[i],c=d.q[j][2];
+  q.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.k===c)x.classList.add("ok")});if(k!==c)o.classList.add("ko");
+  q.querySelector(".fb").textContent=k===c?"Bravo ! ✔":"Pas tout à fait. Riascolta e riprova con la prossima.";
+  const A=ans[i]=ans[i]||{};A[j]=k===c;const n=Object.values(A).filter(Boolean).length,s=document.querySelector(`[data-sc="${i}"]`);
+  s.textContent=`Risultato: ${n} / ${d.q.length}`+(Object.keys(A).length===d.q.length?" – completato !":"");
+  try{if(n>(+localStorage.getItem(K+d.id)||0))localStorage.setItem(K+d.id,n)}catch(x){}bd();return}
+ if(t.matches(".ob .go")){const b=t.closest(".ob"),inp=b.querySelector("input"),oq=DATA[+b.dataset.i].o[+b.dataset.j],a=norm(inp.value),f=b.querySelector(".fb");if(!a)return;
+  const ok=oq[2].split(",").every(g=>g.split("|").some(w=>a.includes(norm(w))));
+  f.style.color=ok?"var(--gr)":"var(--or)";f.innerHTML=(ok?"✔ Bien ! ":"≈ Confronta con la risposta modello. ")+`<br><span style="font-weight:600;color:var(--ink)">Réponse modèle : <b>${oq[1]}</b></span>`}});
+$("#main").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches(".ob input"))e.target.closest(".ob").querySelector(".go").click()});
+function route(){let h=location.hash.slice(1);if(h!=="accueil"&&!DATA.some(d=>d.id===h))h="accueil";
+ document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===h));
+ document.querySelectorAll("#nav a").forEach(a=>{const on=a.dataset.id===h;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});stop();window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();bd();
+</script></body></html>
